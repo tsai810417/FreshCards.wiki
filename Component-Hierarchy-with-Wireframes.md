@@ -12,7 +12,8 @@
             + DropdownContainer 
                 + State: tags
             + SessionButtonsContainer + SessionButtons
-                + State: session          
+                + State: session
+                ![homepage](https://raw.githubusercontent.com/tsai810417/resources/master/homepage.png)            
 ## Decks        
 
 ## Session      
