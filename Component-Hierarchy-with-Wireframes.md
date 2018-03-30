@@ -10,7 +10,7 @@
     + NavBar
         + Components
             + DropdownContainer 
-                + State: tags
+                + State: subjects
             + SessionButtonsContainer + SessionButtons
                 + State: session
                 ![homepage](https://raw.githubusercontent.com/tsai810417/resources/master/homepage_draft.png)            
