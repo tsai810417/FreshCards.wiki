@@ -13,7 +13,7 @@
                 + State: subjects
             + SessionButtonsContainer + SessionButtons
                 + State: session
-                ![homepage](https://raw.githubusercontent.com/tsai810417/resources/master/homepage_draft.png)            
+                ![homepage](https://github.com/tsai810417/resources/blob/master/lading_page.png?raw=true)            
 ## Decks        
 
 ## Session      
