@@ -10,6 +10,7 @@
 | Column Name | Data Type | Details |
 |----------------|-----------|--------------------------|
 | id | integer | not null, primary key |
+| deck_name | string | not null|
 | author_id | integer | not null, foreign key(references to users), indexed, unique |
 | subject_id | integer | not null, foreign key(references to subjects), indexed, unique |       
 ## subjects
