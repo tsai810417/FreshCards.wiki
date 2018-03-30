@@ -13,12 +13,14 @@
                 + State: subjects
             + SessionButtonsContainer + SessionButtons
                 + State: session
-                ![homepage](https://github.com/tsai810417/resources/blob/master/lading_page.png?raw=true)            
+![LandingPage](https://github.com/tsai810417/resources/blob/master/lading_page.png?raw=true)            
+## User Profile            
+![UserProfile](https://github.com/tsai810417/resources/blob/master/UserProfile.png?raw=true)
 ## Decks        
 
 ## Session      
-
+![LogInPage](https://github.com/tsai810417/resources/blob/master/LogInPage.png?raw=true)
 ## DecksSearch     
-
+![DeckSearch](https://github.com/tsai810417/resources/blob/master/SearchDeck.png?raw=true)
 
 
