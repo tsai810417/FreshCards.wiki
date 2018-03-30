@@ -37,7 +37,7 @@
     decks: {
       1: {
         id: 1,
-        deck_name: "Physics 101"
+        deck_name: "AP Physics"
         author_id: 5,
         subject_id: 1
       },
@@ -57,7 +57,7 @@
     subjects: {
       1: {
         id: 1,
-        title: "Physics"
+        title: "Science"
       },
       2: {
         id: 2,
