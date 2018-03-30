@@ -37,16 +37,19 @@
     decks: {
       1: {
         id: 1,
+        deck_name: "Physics 101"
         author_id: 5,
         subject_id: 1
       },
       2: {
         id: 2,
+        deck_name: "General Physics"
         author_id: 2,
         subject_id: 1
       },
       3: {
         id: 3,
+        deck_name: "Geometry"
         author_id: 1,
         subject_id: 2
       }
