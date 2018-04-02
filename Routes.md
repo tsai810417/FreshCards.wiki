@@ -18,3 +18,6 @@
 ### `progresses`
 * `POST /api/progresses` -store the progress
 * `GET /api/progress/:id` -retrieve a progress 
+### `answers`
+* `POST /api/answers` -save the answer
+* `GET /api/answer/:id` -retrieve a answer
