@@ -5,53 +5,43 @@
     users: {
       1: {
         id: 1,
-        username: "Miron Bellamy",
-        session_token: "",
-        password_digest: ""
+        username: "Miron Bellamy"
       },
       2: {
         id: 2,
-        username: "Alim Knight",
-        session_token: "",
-        password_digest: ""
+        username: "Alim Knight"
       },
       3: {
         id: 3,
-        username: "Marinela Ali",
-        session_token: "",
-        password_digest: ""
+        username: "Marinela Ali"
       },
       4: {
         id: 4,
-        username: "Abram Losa",
-        session_token: "",
-        password_digest: ""
+        username: "Abram Losa"
       },
       5: {
         id: 5,
-        username: "Florence Adam",
-        session_token: "",
-        password_digest: ""
+        username: "Florence Adam"
       }
     },
     decks: {
       1: {
         id: 1,
-        deck_name: "AP Physics"
-        author_id: 5,
-        subject_id: 1
+        deckName: "AP Physics"
+        authorId: 5,
+        subjectId: 1
       },
       2: {
         id: 2,
-        deck_name: "General Physics"
-        author_id: 2,
-        subject_id: 1
+        deckName: "General Physics"
+        authorId: 2,
+        subjectId: 1
       },
       3: {
         id: 3,
-        deck_name: "Geometry"
-        author_id: 1,
-        subject_id: 2
+        deckName: "Geometry"
+        authorId: 1,
+        subjectId: 2
       }
     },
     subjects: {
@@ -67,14 +57,14 @@
     questions: {
       1: {
         id: 1,
-        deck_id: 2,
-        answer_id: 1,
+        deckId: 2,
+        answerId: 1,
         body: "What is the equation of Ideal Gas Law"
       },
       2: {
         id: 2,
-        deck_id: 2,
-        answer_id: 2,
+        deckId: 2,
+        answerId: 2,
         body: "What is the name for the distance around outside of a circle"
       }
 
@@ -93,14 +83,14 @@
       1: {
         id: 1,
         status: 1,
-        deck_id: 1,
-        user_id: 3
+        deckId: 1,
+        userId: 3
       },
       2: {
         id: 1,
         status: 2,
-        deck_id: 2,
-        user_id: 4
+        deckId: 2,
+        userId: 4
       }
     }
   },
@@ -116,7 +106,7 @@
   },
 
   session: {
-
+    currentUser: null
   }
 } 
 ```
