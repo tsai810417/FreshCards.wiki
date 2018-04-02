@@ -96,7 +96,7 @@
   },
   
   ui: {
-
+    loading: true/false
   },
 
   errors: {
