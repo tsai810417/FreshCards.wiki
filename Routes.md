@@ -15,9 +15,14 @@
 * `GET /api/deck/:id` -return a deck
 * `POST /api/decks` -create new deck
 * `PATCH /api/deck/:id` -update a deck
+* `POST /api/deck/:id/questions` -save the question
+* `POST /api/deck/:id/answers` -save the answer
 ### `progresses`
 * `POST /api/progresses` -store the progress
 * `GET /api/progress/:id` -retrieve a progress 
 ### `answers`
-* `POST /api/answers` -save the answer
+* `PATCH /api/answer/:id` -update a answer 
 * `GET /api/answer/:id` -retrieve a answer
+### `questions`
+* `PATCH /api/question/:id` -update a question 
+* `GET /api/question/:id` -retrieve a question
