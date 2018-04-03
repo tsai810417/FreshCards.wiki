@@ -1,26 +1,51 @@
 # React Component Hierarchy with Wireframes      
 ## Functional Component Hierarchy     
-+ Root
-    + App
-        + NavBar
-        + Main
-        + Footer     
-## NavBar     
-+ NavBar
-    + NavBar
-        + Components
-            + DropdownContainer 
-                + State: subjects
-            + SessionButtonsContainer + SessionButtons
-                + State: session
++ `Root`
+    + `App`
+        + `NavBar`
+        + `Main`
+        + `Footer`     
+## NavBar      
++ `NavBar`
+    + Components
+        + `DropdownContainer` + `Dropdown` 
+           + State: `subjects`
+        + `SessionButtonsContainer` + `SessionButtons`
+           + State: `session`
 ![LandingPage](https://github.com/tsai810417/resources/blob/master/lading_page.png?raw=true)            
-## User Profile            
+## Decks             
+* `DeckIndexContainer` + `DeckIndex`
+   * Route: `/#/dashboard`
+   * State: `decks`
+   * Components:
+      * `DeckIndexItem`
+          * State: `decks[:id]`
+* `ProfileDeckIndexContainer` + `DeckIndex`
+   * Routes: `/#/profile`
+   * State: `decks`, `users`
+   * Components:
+      * `DeckIndexItem`
+          * State: `deck[:id]`, `user[:id]`
 ![UserProfile](https://github.com/tsai810417/resources/blob/master/UserProfile.png?raw=true)
-## Decks        
-
-## Session      
+* `DeckShowContainer` + `DeckShow`
+   * Route: `/#/decks/:deckId`
+   * State: `deck[:id]`, `questions[:id]`, `answers[:id]`
+* `DeckFormContainer` + `DeckForm`
+   * Route: `/#/decks/new` or `/#/decks/:deckId/edit`
+   * State: `errors.deckForm`
+## Session       
+* `SessionFormContainer` + `SessionForm`
+   * Route: `/#/login` or `/#/signup`
+   * State: `errors.login`, `errors.signup`    
 ![LogInPage](https://github.com/tsai810417/resources/blob/master/LogInPage.png?raw=true)
-## DecksSearch     
+## DecksSearch        
+* `DeckSearchIndexContainer` + `UserSearchIndex`
+   * Route: `/#/profile`
+   * State: `ui`
+   * Components: 
+       * `UserSearchIndexItem`
+       * State: none
+
 ![DeckSearch](https://github.com/tsai810417/resources/blob/master/SearchDeck.png?raw=true)
 
 
