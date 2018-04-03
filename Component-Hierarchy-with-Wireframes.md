@@ -30,9 +30,11 @@
 * `DeckShowContainer` + `DeckShow`
    * Route: `/#/decks/:deckId`
    * State: `deck[:id]`, `questions[:id]`, `answers[:id]`
+![DeckShow](https://github.com/tsai810417/resources/blob/master/DeckShow.png?raw=true)
 * `DeckFormContainer` + `DeckForm`
    * Route: `/#/decks/new` or `/#/decks/:deckId/edit`
    * State: `errors.deckForm`
+![DeckForm](https://github.com/tsai810417/resources/blob/master/DeckForm.png?raw=true)
 ## Session       
 * `SessionFormContainer` + `SessionForm`
    * Route: `/#/login` or `/#/signup`
