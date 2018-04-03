@@ -34,7 +34,7 @@
 * `DeckFormContainer` + `DeckForm`
    * Route: `/#/decks/new` or `/#/decks/:deckId/edit`
    * State: `errors.deckForm`
-![DeckForm](https://github.com/tsai810417/resources/blob/master/DeckForm.png?raw=true)
+![DeckForm](https://github.com/tsai810417/resources/blob/master/DeckForm1.png?raw=true)
 ## Session       
 * `SessionFormContainer` + `SessionForm`
    * Route: `/#/login` or `/#/signup`
