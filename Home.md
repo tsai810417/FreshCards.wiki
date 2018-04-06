@@ -1,6 +1,6 @@
 Welcome to the FreshCards wiki!
 # FreshCards Proposal
-[Live Demo](#)
+[Live Demo](https://freshcard.herokuapp.com/)
 
 + [MVP Lists](https://github.com/tsai810417/FreshCards/wiki/MVP-Lists)
 + [Component Hierarchy with Wireframes](https://github.com/tsai810417/FreshCards/wiki/Component-Hierarchy-with-Wireframes)
